@@ -52,4 +52,14 @@ function main() {
 
 }
 
-main();
+if (typeof document !== "undefined") {
+    main();
+}
+
+if (typeof module !== "undefined") {
+    module.exports = {
+        playButton,
+        stopButton,
+        resetButton
+    };
+}
